@@ -7,6 +7,7 @@ When I'm not benchmarking custom ray tracers or tinkering with rendering pipelin
 [![Resume](https://img.shields.io/badge/-Resume-086528?style=for-the-badge&logo=overleaf&logoColor=white)](https://github.com/JayNakum/Resume/blob/main/Documents/Jay_Nakum_Resume.pdf) 
 [![linkedin.com/in/JayNakum](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/JayNakum) 
 [![github.com/JayNakum](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JayNakum) 
+[![Behance](https://img.shields.io/badge/-Behance-0057FF?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/jnakum) 
 [![artstation.com/jaynakum](https://img.shields.io/badge/ArtStation-13AFF0?style=for-the-badge&logo=artstation&logoColor=white)](https://www.artstation.com/jaynakum) 
 [![instagram.com/0xart3d](https://img.shields.io/badge/Instagram-DD2A7B?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/0xart3d) 
 
